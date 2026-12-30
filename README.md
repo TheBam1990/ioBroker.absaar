@@ -161,6 +161,8 @@ Older entries are archived in [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 
 ## License
 
+See the [MIT license](LICENSE).
+
 MIT License
 
 Copyright (c) 2026 TheBam
